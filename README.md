@@ -118,33 +118,30 @@ netflix-top10-analysis/
 ### 🇦🇷 Country-Level Insights – Argentina  
 ![Argentina Top 10](images/argentina_top10.png)  
 
-<h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
-
+<h2><a class="anchor" id="how-to-run-this-project"></a>🚀 How to Run This Project</h2>
+## 
 1. Clone the repository:
 ```bash
 git clone https://github.com/yourusername/netflix-top10-analysis.git
+```
 
-2.Load CSVs into /data/
+2. Load CSVs into `/data/`.
 
-3.Run analysis notebooks:
+3. Run analysis notebooks:
+- `notebooks/netflix_eda.ipynb`
+- `notebooks/netflix_country_analysis.ipynb`
 
-notebooks/netflix_eda.ipynb`
-
-notebooks/netflix_country_analysis.ipynb`
 ---
-<h2><a class="anchor" id="final-recommendations"></a>Final Recommendations</h2>
 
+## 📌 Final Recommendations
 - Balance short-term viral hits with long-term multi-season content.
-
 - Invest in regional storytelling for cross-border adaptability.
-
 - Promote non-English content to grow global reach.
-
 - Expand family-friendly and animated titles.
+
 ---
 
-<h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
-
-**Farhat-Ul-Ain**   
+## 👤 Author & Contact
+**Farhat-Ul-Ain**  
 📧 Email: farhatulainakmal@gmail.com  
-🔗 [LinkedIn](www.linkedin.com/in/farhat-ul-ain-akmall-6a1b89374/)  
+🔗 [LinkedIn](https://www.linkedin.com/in/farhat-ul-ain-akmall-6a1b89374/)
